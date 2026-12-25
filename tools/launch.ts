@@ -1,0 +1,2 @@
+import { World } from '../src/physics/world';
+for (let v = 254; v <= 268; v += 0.5) { const seen: string[] = []; for (let s = 1; s < 5; s++) { const w = new World(s), b = w.addBallAtPlunger(); for (let i = 0; i < 300; i++) w.step(); w.events.length = 0; b.vy = v + s * 0.3; let h = ''; for (let i = 0; i < 6000 && !h; i++) { w.step(); const e = w.events.find(q => !/wall|entered|launched|bumper|rail|flipper/.test(q.id)); if (e) h = e.id; w.events.length = 0; } seen.push(h || `-${b.x.toFixed(0)},${b.y.toFixed(0)}`); } console.log(v, seen.join(' ')); }

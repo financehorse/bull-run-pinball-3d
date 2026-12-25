@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob:; media-src 'self' blob:">
+<title>Bull Run Pinball 3D</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="stage"></div>
+<div id="popups" aria-hidden="true"></div>
+<div id="fps" aria-hidden="true" hidden></div>
+
+<aside id="left" class="panel">
+  <div class="brand"><i></i><i></i><i></i><i></i><b>Bull Run 3D</b></div>
+  <section id="missionBox">
+    <h2>Current assignment</h2>
+    <h3 id="mName"></h3>
+    <p id="mGoal"></p>
+    <div class="bar"><i id="mBar"></i></div>
+    <div class="row"><span id="mCount"></span><span id="mReward" class="gold"></span></div>
+  </section>
+  <section class="grow">
+    <h2 id="career">Career</h2>
+    <ol id="ranks"></ol>
+  </section>
+  <section class="hints"><p><kbd>Z</kbd><kbd>/</kbd>flippers</p><p><kbd>Space</kbd>launch</p><p><kbd>X</kbd><kbd>.</kbd>nudge</p><p><kbd>C</kbd>camera</p></section>
+</aside>
+
+<aside id="right" class="panel">
+  <section>
+    <h2>Net worth</h2>
+    <div id="score">$0</div>
+    <div class="row dim"><span>To beat</span><span id="best"></span></div>
+  </section>
+  <section id="boardBox"><p id="board"></p></section>
+  <section class="facts">
+    <div><h2>Ball</h2><b id="fBall">1 of 3</b></div>
+    <div><h2>Leverage</h2><b id="fLev">1x</b></div>
+    <div><h2>Extra</h2><b id="fExtra">0</b></div>
+  </section>
+  <section>
+    <h2>Market mood</h2>
+    <div id="mini"></div>
+    <div class="mood"><i id="moodDot"></i></div>
+    <div class="row dim"><span>Bear</span><span id="moodText">Neutral</span><span>Bull</span></div>
+  </section>
+  <section id="powerBox">
+    <h2>Launch power</h2>
+    <div class="power"><u></u><i id="power"></i></div>
+    <div class="row dim"><span id="powerTip">Hold Space, then release</span></div>
+  </section>
+  <section class="grow">
+    <h2>Open positions</h2>
+    <dl id="open">
+      <dt>Short Squeeze</dt><dd id="oSq"></dd>
+      <dt>The Vault</dt><dd id="oVault"></dd>
+      <dt>Options desk</dt><dd id="oOpt"></dd>
+      <dt>Bailouts lit</dt><dd id="oBail"></dd>
+      <dt>Bumper price</dt><dd id="oBump"></dd>
+      <dt>Circuit Breaker</dt><dd id="oSave"></dd>
+    </dl>
+  </section>
+  <section>
+    <h2>Regulator attention</h2>
+    <div class="tilt" id="tilt"><i></i><i></i><i></i></div>
+  </section>
+</aside>
+
+<div id="mapBox" aria-hidden="true" hidden><svg id="map" viewBox="-8 -8 200 266"></svg><b id="mapName"></b></div>
+<div id="boss" aria-hidden="true"><div class="row"><b id="bossName"></b><span id="bossTip"></span></div><div class="hp"><i id="bossLag"></i><i id="bossHp"></i><u></u><u></u></div></div>
+<div id="banner" aria-live="polite"><b></b><span></span></div>
+<div id="ticker" aria-hidden="true"><div id="tape"></div></div>
+<div id="overlay"></div>
+<div id="loading">Loading</div>
+<script src="app.js"></script>
+</body>
+</html>
